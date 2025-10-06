@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3 uid="uid://b12h5djipv0ih"]
+
+[ext_resource type="Texture2D" uid="uid://74mqibmq5th0" path="res://faith-spark-background1.jpg" id="1_83s16"]
+[ext_resource type="Script" uid="uid://vw1uik1lapom" path="res://control.gd" id="1_wut1r"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="FaithSparkBackground1" type="Sprite2D" parent="."]
+position = Vector2(1038.5, 465.5)
+scale = Vector2(1.0786458, 0.88611114)
+texture = ExtResource("1_83s16")
+
+[node name="Control" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_wut1r")
+
+[node name="Button" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 819.0
+offset_top = 650.0
+offset_right = 1121.0
+offset_bottom = 730.0
+text = "Quit"
+
+[node name="Button2" type="Button" parent="Control"]
+layout_mode = 0
+offset_left = 803.0
+offset_top = 307.0
+offset_right = 1152.0
+offset_bottom = 476.0
+text = "Start"
+
+[connection signal="pressed" from="Control/Button" to="Control" method="_on_button_pressed"]
+[connection signal="pressed" from="Control/Button2" to="Control" method="_on_button_2_pressed"]

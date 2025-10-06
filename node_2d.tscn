@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://4pqund3nukl7"]
+
+[ext_resource type="Texture2D" uid="uid://o0indwlh3yjm" path="res://istockphoto-1447471637-640x640.jpg" id="1_wtcfe"]
+[ext_resource type="AudioStream" uid="uid://chqbipnf7xb3v" path="res://mixkit-game-level-completed-2059.wav" id="2_0e48y"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Istockphoto1447471637640x640" type="Sprite2D" parent="."]
+position = Vector2(962, 492.00003)
+scale = Vector2(2.3912761, 2.8298612)
+texture = ExtResource("1_wtcfe")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("2_0e48y")
+autoplay = true
+attenuation = 0.2871746
